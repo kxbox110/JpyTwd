@@ -29,18 +29,18 @@ jobs:
         run: gradle assembleDebug --no-daemon
 
       - name: Rename APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk KrwTwd.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk JpyTwd.apk
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: KrwTwd-apk
-          path: KrwTwd.apk
+          name: JpyTwd-apk
+          path: JpyTwd.apk
 
       - name: Publish to Releases (direct download link)
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
           name: 最新版 APK
-          files: KrwTwd.apk
+          files: JpyTwd.apk
           make_latest: true
